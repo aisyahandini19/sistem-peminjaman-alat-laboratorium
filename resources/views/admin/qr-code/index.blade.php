@@ -294,8 +294,9 @@
                     Mahasiswa cukup memindai QR Code menggunakan kamera HP
                     untuk membuka halaman Portal Mahasiswa LabCare.
                 </p>
-
+                 {{-- INFORMASI PERTAMA: QR Code berlaku untuk semua mahasiswa --}}
                 <div class="qr-detail">
+                    {{-- Ikon yang menggambarkan seluruh mahasiswa --}}
                     <div class="qr-detail-icon">
                         <i class="fas fa-users"></i>
                     </div>
@@ -308,12 +309,12 @@
                         </span>
                     </div>
                 </div>
-
+                {{-- INFORMASI KEDUA: Akses melalui smartphone --}}
                 <div class="qr-detail">
                     <div class="qr-detail-icon">
                         <i class="fas fa-mobile-alt"></i>
                     </div>
-
+                    {{-- Keterangan cara mengakses Portal Mahasiswa --}}
                     <div class="qr-detail-text">
                         <strong>Akses Melalui Smartphone</strong>
                         <span>
@@ -322,7 +323,7 @@
                         </span>
                     </div>
                 </div>
-
+                {{-- INFORMASI KETIGA: Login menggunakan NIM --}}
                 <div class="qr-detail">
                     <div class="qr-detail-icon">
                         <i class="fas fa-id-card"></i>
@@ -336,7 +337,7 @@
                         </span>
                     </div>
                 </div>
-
+                {{-- MENAMPILKAN ALAMAT TUJUAN QR CODE --}}
                 <div class="qr-url-box">
                     <small>Alamat tujuan QR Code</small>
                     <span>{{ $url }}</span>
@@ -351,7 +352,7 @@
                 <div class="qr-preview-label">
                     QR CODE PORTAL MAHASISWA
                 </div>
-
+                {{-- Menampilkan gambar QR Code yang telah dibuat oleh Controller --}}
                 <div class="qr-image-wrapper">
                     <img src="data:image/png;base64,{{ $qrCode }}" alt="QR Code Portal Mahasiswa LabCare">
                 </div>
@@ -360,7 +361,7 @@
                     Pindai kode ini menggunakan kamera smartphone
                     untuk membuka Portal Mahasiswa.
                 </p>
-
+                {{-- Tombol untuk mengunduh QR Code dalam format PNG --}}
                 <a href="{{ route('admin.qr-code.download') }}" class="qr-download-btn">
                     <i class="fas fa-download"></i>
                     Unduh QR Code PNG

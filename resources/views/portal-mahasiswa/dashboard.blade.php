@@ -7,8 +7,6 @@
     <title>Dashboard Mahasiswa | LabCare</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
     <style>
@@ -594,33 +592,45 @@
             </div>
 
             <div class="menu-title">MENU UTAMA</div>
-
-
-
             <nav class="menu">
 
-                <a href="{{ route('portal.mahasiswa.dashboard') }}" class="menu-item active">
-                    <span class="menu-icon">⌂</span>
+                {{-- BERANDA --}}
+                <a href="{{ route('portal.mahasiswa.dashboard') }}"
+                    class="menu-item {{ request()->routeIs('portal.mahasiswa.dashboard') ? 'active' : '' }}">
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-house"></i>
+                    </span>
                     <span class="menu-label">Beranda</span>
                 </a>
 
-                <a href="{{ route('portal.mahasiswa.peminjaman') }}" class="menu-item">
-                    <span class="menu-icon">▣</span>
+                {{-- PEMINJAMAN ALAT --}}
+                <a href="{{ route('portal.mahasiswa.peminjaman') }}"
+                    class="menu-item {{ request()->routeIs('portal.mahasiswa.peminjaman*') ? 'active' : '' }}">
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-box"></i>
+                    </span>
                     <span class="menu-label">Peminjaman Alat</span>
                 </a>
 
-                <a href="{{ route('portal.mahasiswa.pengembalian') }}" class="menu-item">
-                    <span class="menu-icon">↩</span>
+                {{-- PENGEMBALIAN --}}
+                <a href="{{ route('portal.mahasiswa.pengembalian') }}"
+                    class="menu-item {{ request()->routeIs('portal.mahasiswa.pengembalian*') ? 'active' : '' }}">
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-arrow-rotate-left"></i>
+                    </span>
                     <span class="menu-label">Pengembalian</span>
                 </a>
 
-                <a href="{{ route('portal.mahasiswa.riwayat') }}" class="menu-item">
-                    <span class="menu-icon">▤</span>
+                {{-- RIWAYAT TRANSAKSI --}}
+                <a href="{{ route('portal.mahasiswa.riwayat') }}"
+                    class="menu-item {{ request()->routeIs('portal.mahasiswa.riwayat*') ? 'active' : '' }}">
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </span>
                     <span class="menu-label">Riwayat Transaksi</span>
                 </a>
 
             </nav>
-
             <div class="sidebar-bottom">
 
                 <form action="{{ route('portal.mahasiswa.logout') }}" method="POST">

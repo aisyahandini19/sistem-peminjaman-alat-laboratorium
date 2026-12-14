@@ -583,23 +583,35 @@
 
             <nav class="menu">
 
+                {{-- BERANDA --}}
                 <a href="{{ route('portal.mahasiswa.dashboard') }}" class="menu-item">
-                    <span class="menu-icon">⌂</span>
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-house"></i>
+                    </span>
                     <span class="menu-label">Beranda</span>
                 </a>
 
+                {{-- PEMINJAMAN ALAT --}}
                 <a href="{{ route('portal.mahasiswa.peminjaman') }}" class="menu-item">
-                    <span class="menu-icon">▣</span>
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-box"></i>
+                    </span>
                     <span class="menu-label">Peminjaman Alat</span>
                 </a>
 
+                {{-- PENGEMBALIAN --}}
                 <a href="{{ route('portal.mahasiswa.pengembalian') }}" class="menu-item">
-                    <span class="menu-icon">↩</span>
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-arrow-rotate-left"></i>
+                    </span>
                     <span class="menu-label">Pengembalian</span>
                 </a>
 
+                {{-- RIWAYAT TRANSAKSI --}}
                 <a href="{{ route('portal.mahasiswa.riwayat') }}" class="menu-item active">
-                    <span class="menu-icon">▤</span>
+                    <span class="menu-icon">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </span>
                     <span class="menu-label">Riwayat Transaksi</span>
                 </a>
 
